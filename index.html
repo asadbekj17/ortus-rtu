@@ -1,0 +1,77 @@
+<h2>Weekly Schedule</h2>
+        <table>
+          <thead><tr><th>Day</th><th>Time</th><th>Course</th><th>Format</th></tr></thead>
+          <tbody>
+            <tr><td>Mon</td><td>10:00–11:30</td><td>Business Strategy</td><td>Lecture — Zoom</td></tr>
+            <tr><td>Tue</td><td>14:00–15:30</td><td>Marketing Management</td><td>Seminar</td></tr>
+            <tr><td>Wed</td><td>12:00–13:30</td><td>Financial Accounting</td><td>Lecture</td></tr>
+            <tr><td>Thu</td><td>09:00–10:30</td><td>Economics & Data Analysis</td><td>Workshop</td></tr>
+            <tr><td>Fri</td><td>15:00–16:30</td><td>Entrepreneurship Project</td><td>Group Work</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Assignments -->
+      <div class="card tab" id="assignments">
+        <h2>Assignments</h2>
+        <table>
+          <thead><tr><th>Course</th><th>Assignment</th><th>Due Date</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Business Strategy</td><td>Case Study: Tesla Global Expansion</td><td>01 Nov 2025</td><td>Submitted</td></tr>
+            <tr><td>Marketing Management</td><td>Project: Brand Positioning</td><td>08 Nov 2025</td><td>In Progress</td></tr>
+            <tr><td>Financial Accounting</td><td>Balance Sheet Analysis</td><td>12 Nov 2025</td><td>Submitted</td></tr>
+            <tr><td>Economics & Data Analysis</td><td>Report: Market Trends</td><td>15 Nov 2025</td><td>Not Started</td></tr>
+            <tr><td>Entrepreneurship Project</td><td>Business Plan Presentation</td><td>22 Nov 2025</td><td>Not Started</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Grades -->
+      <div class="card tab" id="grades">
+        <h2>Grades</h2>
+        <table>
+          <thead><tr><th>Course</th><th>Assessment</th><th>Grade</th><th>ECTS</th></tr></thead>
+          <tbody>
+            <tr><td>Business Strategy</td><td>Midterm Exam</td><td>8 / 10</td><td>B</td></tr>
+            <tr><td>Marketing Management</td><td>Project Work</td><td>9 / 10</td><td>A</td></tr>
+            <tr><td>Financial Accounting</td><td>Test 1</td><td>7 / 10</td><td>C</td></tr>
+            <tr><td>Economics & Data Analysis</td><td>Assignment Average</td><td>8 / 10</td><td>B</td></tr>
+            <tr><td>Entrepreneurship Project</td><td>Business Pitch</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Calendar -->
+      <div class="card tab" id="calendar">
+        <h2>Upcoming Lectures & Conferences</h2>
+        <table>
+          <thead><tr><th>Date</th><th>Event</th><th>Platform</th><th>Link</th></tr></thead>
+          <tbody>
+            <tr><td>21 Oct 2025</td><td>Webinar: Global Business Strategy</td><td>Eventbrite / Zoom</td><td><a href="#">Join</a></td></tr>
+            <tr><td>25 Oct 2025</td><td>Open Lecture: Marketing in Digital Era</td><td>YouTube Live</td><td><a href="#">Watch</a></td></tr>
+            <tr><td>30 Oct 2025</td><td>Workshop: Entrepreneurship & Innovation</td><td>Google Meet</td><td><a href="#">Join</a></td></tr>
+            <tr><td>05 Nov 2025</td><td>Conference: Economics of Sustainability</td><td>University Stream</td><td><a href="#">Watch</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Demo student portal • Not an official RTU site. For personal educational use only.
+</footer>
+
+<script>
+  document.querySelectorAll('.tablink').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      e.preventDefault();
+      document.querySelectorAll('.tablink').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
